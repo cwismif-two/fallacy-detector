@@ -1,0 +1,2 @@
+# No external dependencies required for basic functionality
+# Future: could add openai or anthropic for LLM-based analysis
