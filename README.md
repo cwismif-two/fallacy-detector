@@ -2,6 +2,8 @@
 
 A Python CLI tool that analyzes text for logical fallacies.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ## Features
 
 - Detects common logical fallacies in text
